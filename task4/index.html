@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="container">
+
+        <div class="weather-card">
+
+            <h1>
+                <i class="fa-solid fa-cloud-sun"></i>
+                Weather Dashboard
+            </h1>
+
+            <div class="search-box">
+
+                <input
+                    type="text"
+                    id="city"
+                    placeholder="Enter City Name">
+
+                <button id="searchBtn">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                    Search
+                </button>
+
+            </div>
+
+            <div id="loading" class="loading">
+
+                <div class="loader"></div>
+
+                <p>Fetching Weather...</p>
+
+            </div>
+
+            <div id="error" class="error"></div>
+
+            <div id="weather" class="weather-data">
+
+                <h2 id="cityName">City Name</h2>
+
+                <img
+                    id="icon"
+                    src=""
+                    alt="Weather Icon">
+
+                <h1 id="temp">--°C</h1>
+
+                <p id="description">
+                    Weather Description
+                </p>
+
+                <div class="details">
+
+                    <div class="box">
+
+                        <i class="fa-solid fa-droplet"></i>
+
+                        <h3 id="humidity">
+                            --
+                        </h3>
+
+                        <p>Humidity</p>
+
+                    </div>
+
+                    <div class="box">
+
+                        <i class="fa-solid fa-wind"></i>
+
+                        <h3 id="wind">
+                            --
+                        </h3>
+
+                        <p>Wind Speed</p>
+
+                    </div>
+
+                    <div class="box">
+
+                        <i class="fa-solid fa-temperature-three-quarters"></i>
+
+                        <h3 id="feels">
+                            --
+                        </h3>
+
+                        <p>Feels Like</p>
+
+                    </div>
+
+                    <div class="box">
+
+                        <i class="fa-solid fa-eye"></i>
+
+                        <h3 id="visibility">
+                            --
+                        </h3>
+
+                        <p>Visibility</p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+            <div class="history">
+
+                <h3>Recent Searches</h3>
+
+                <ul id="historyList"></ul>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
